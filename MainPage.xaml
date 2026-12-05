@@ -1,0 +1,63 @@
+<ContentPage x:Class="MiPrimeraVez.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="15"
+            VerticalOptions="Center"
+            MaximumWidthRequest="400">
+
+            <Label
+                Text="Calculadora"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                Margin="0,0,0,10" />
+
+            <Border
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 12"
+                Padding="15,10"
+                Margin="0,0,0,10">
+                <Label
+                    x:Name="lblPantalla"
+                    Text="0"
+                    FontSize="40"
+                    FontAttributes="Bold"
+                    HorizontalTextAlignment="End"
+                    LineBreakMode="TailTruncation" />
+            </Border>
+
+            <Grid
+                RowDefinitions="65,65,65,65,65"
+                ColumnDefinitions="*,*,*,*"
+                RowSpacing="10"
+                ColumnSpacing="10">
+
+                <Button Grid.Row="0" Grid.Column="0" Text="7" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="0" Grid.Column="1" Text="8" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="0" Grid.Column="2" Text="9" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="0" Grid.Column="3" Text="÷" FontSize="24" FontAttributes="Bold" Clicked="OnOperacionClicked" />
+
+                <Button Grid.Row="1" Grid.Column="0" Text="4" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="1" Grid.Column="1" Text="5" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="1" Grid.Column="2" Text="6" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="1" Grid.Column="3" Text="×" FontSize="24" FontAttributes="Bold" Clicked="OnOperacionClicked" />
+
+                <Button Grid.Row="2" Grid.Column="0" Text="1" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="2" Grid.Column="1" Text="2" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="2" Grid.Column="2" Text="3" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="2" Grid.Column="3" Text="-" FontSize="24" FontAttributes="Bold" Clicked="OnOperacionClicked" />
+
+                <Button Grid.Row="3" Grid.Column="0" Text="⌫" FontSize="22" FontAttributes="Bold" Clicked="OnLimpiarClicked" />
+                <Button Grid.Row="3" Grid.Column="1" Text="0" FontSize="22" Clicked="OnNumeroClicked" />
+                <Button Grid.Row="3" Grid.Column="2" Text="." FontSize="24" FontAttributes="Bold" Clicked="OnPuntoClicked" />
+                <Button Grid.Row="3" Grid.Column="3" Text="+" FontSize="24" FontAttributes="Bold" Clicked="OnOperacionClicked" />
+
+                <Button Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="4" Text="=" FontSize="24" FontAttributes="Bold" Clicked="OnIgualClicked" />
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
